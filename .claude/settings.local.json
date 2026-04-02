@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"/Users/admin/Downloads/Sunday Website \\(1\\)\")",
+      "Bash(ls -la \"/Users/admin/Downloads/Sunday Website \\(1\\)/\")",
+      "Bash(find \"/Users/admin/Downloads/Sunday Website \\(1\\)/app\" -type f -name \"*.tsx\" -o -name \"*.ts\" -o -name \"*.jsx\")",
+      "Bash(find '/Users/admin/Downloads/Sunday Website \\(1\\)/app' -type f)",
+      "Bash(ls \"/Users/admin/Downloads/Sunday Website \\(1\\)/public/\")",
+      "Bash(ls \"/Users/admin/Downloads/Sunday Website \\(1\\)/components/\")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
